@@ -1,0 +1,57 @@
+{
+    "project_id": "CSC5515_G09",
+    "project_title": "LLM-Based Student Feedback Sentiment Analysis for University Teaching Evaluation",
+    "export_timestamp_utc": "2026-12-18T15:29:58.870991+00:00",
+    "report_notebook": "04_Final_Results_and_Report_Artifacts.ipynb",
+    "report_cells_completed": 10,
+    "conventional_configurations": 3,
+    "llm_configurations": 13,
+    "llm_runs": 27,
+    "human_test_samples": 450,
+    "llm_test_predictions": 12150,
+    "invalid_llm_predictions": 56,
+    "total_aligned_test_predictions": 13500,
+    "qualitative_review_cases": 50,
+    "expected_main_tables": 24,
+    "available_main_tables": 24,
+    "expected_main_figures": 18,
+    "available_main_figures": 18,
+    "required_artifact_formats_verified": true,
+    "public_archive_verified": true,
+    "restricted_archive_verified": true,
+    "original_source_packages_modified": false,
+    "report_working_directory_deleted": false,
+    "unique_export_staging_directory": "/kaggle/working/CSC5515_G09_Export_Staging/export_eqf8lm_x",
+    "new_model_training": false,
+    "new_model_inference": false,
+    "reference_labels_modified": false,
+    "dataset_source_readiness": {
+        "human_reference_finalized": true,
+        "experimental_dataset_ready": false
+    },
+    "full_experiment_reexecution_verified": false,
+    "public_privacy_manual_review_required": true,
+    "ai_use_disclosure_confirmation_required": true,
+    "notebooks_included_in_export_archives": false,
+    "missing_report_dependencies": [],
+    "archives": [
+        {
+            "Archive": "CSC5515_G09_Final_Report_Artifacts.zip",
+            "Path": "/kaggle/working/CSC5515_G09_Final_Report_Artifacts.zip",
+            "Files": 378,
+            "Size (MB)": 8.457843780517578,
+            "SHA256": "8007854ab9511a7bac3730a8894fa7dbf6ce3067d89a8cf00295d6f9b80156d1",
+            "ZIP integrity": "Passed",
+            "Manifest verification": "Passed"
+        },
+        {
+            "Archive": "CSC5515_G09_Restricted_Reproducibility_Artifacts.zip",
+            "Path": "/kaggle/working/CSC5515_G09_Restricted_Reproducibility_Artifacts.zip",
+            "Files": 482,
+            "Size (MB)": 11.489809036254883,
+            "SHA256": "133eafd5f80666502d18d557948ee3bb740691582f82a9e3ceaacd9301444806",
+            "ZIP integrity": "Passed",
+            "Manifest verification": "Passed"
+        }
+    ]
+}

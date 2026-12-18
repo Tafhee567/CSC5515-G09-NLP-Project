@@ -1,0 +1,3 @@
+Archive,Path,Files,Size (MB),SHA256,ZIP integrity,Manifest verification
+CSC5515_G09_Final_Report_Artifacts.zip,/kaggle/working/CSC5515_G09_Final_Report_Artifacts.zip,378,8.457843780517578,8007854ab9511a7bac3730a8894fa7dbf6ce3067d89a8cf00295d6f9b80156d1,Passed,Passed
+CSC5515_G09_Restricted_Reproducibility_Artifacts.zip,/kaggle/working/CSC5515_G09_Restricted_Reproducibility_Artifacts.zip,482,11.489809036254883,133eafd5f80666502d18d557948ee3bb740691582f82a9e3ceaacd9301444806,Passed,Passed

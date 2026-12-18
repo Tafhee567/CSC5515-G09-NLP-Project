@@ -1,0 +1,23 @@
+# Restricted research artifacts
+*Restricted*
+Dataset preparation and Annotation.zip
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials and secrets
+.env
+.env.*
+*.token
+credentials.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
